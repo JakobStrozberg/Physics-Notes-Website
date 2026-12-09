@@ -16,6 +16,81 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Momentum & Collisions: p=mv Formula & Examples",
+      "description": "Momentum formula p = mv (kg·m/s), with impulse, conservation and elastic vs inelastic collisions explained through worked examples.",
+      "author": {
+        "@type": "Person",
+        "name": "Jake Strozberg"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Jake's Physics Notes"
+      },
+      "educationalLevel": "High School",
+      "learningResourceType": "Tutorial",
+      "educationalUse": "Study Guide"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "What is the momentum formula?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The momentum formula is p = mv, where p is momentum (kg·m/s), m is mass (kg), and v is velocity (m/s). Momentum is a vector quantity in the direction of velocity."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is the SI unit of momentum?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The SI unit of momentum is kg·m/s (kilogram-meter per second), which is equivalent to N·s (newton-second). Both units represent the same physical quantity."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is impulse and how is it related to momentum?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Impulse is the product of force and time: J = FΔt. It equals the change in momentum: J = Δp = m(v_f - v_i). Impulse measures how much a force changes an object's momentum over time."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is the law of conservation of momentum?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The law of conservation of momentum states that the total momentum of an isolated system (no external net force) remains constant. In a collision: m₁v₁ᵢ + m₂v₂ᵢ = m₁v₁f + m₂v₂f. This principle applies to all collisions."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is the difference between elastic and inelastic collisions?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In elastic collisions, both momentum and kinetic energy are conserved. In inelastic collisions, momentum is conserved but kinetic energy is not—some energy converts to heat, sound, or deformation. Both types obey conservation of momentum."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is a perfectly inelastic collision?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A perfectly inelastic collision occurs when objects stick together after colliding and move with a common final velocity. The formula is m₁v₁ᵢ + m₂v₂ᵢ = (m₁ + m₂)vf, where vf = (m₁v₁ᵢ + m₂v₂ᵢ)/(m₁ + m₂)."
+        }
+      }, {
+        "@type": "Question",
+        "name": "Is momentum a vector or scalar quantity?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Momentum is a vector quantity. It has both magnitude (p = mv) and direction (same as the velocity vector). In collisions, you must consider the direction when adding momenta."
+        }
+      }]
+    }
+    </script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>
         window.MathJax = {
@@ -224,7 +299,7 @@
                 </div>
                 
                 <h2>Introduction to Momentum</h2>
-                <p>Momentum is a fundamental concept in physics that describes the quantity of motion of an object. It is closely related to Newton's laws of motion and provides a powerful framework for analyzing collisions and other interactions between objects. Understanding momentum helps us explain everything from car crashes to rocket propulsion.</p>
+                <p>Momentum is a fundamental concept in physics that describes the quantity of motion of an object. It is closely related to <a href="forces-newtons-laws.html">Newton's laws of motion</a> and provides a powerful framework for analyzing collisions and other interactions between objects. Understanding momentum helps us explain everything from car crashes to rocket propulsion. Building on concepts from <a href="acceleration.html">acceleration</a>, momentum connects the mass and velocity of objects to predict collision outcomes.</p>
                 
                 <div class="table-of-contents card mb-4">
                     <div class="card-body">
@@ -322,7 +397,7 @@
                 <p>Collisions are interactions where objects come into contact and exert forces on each other for a short time. They can be classified into three types:</p>
                 
                 <h4>Elastic Collisions</h4>
-                <p>In elastic collisions, both momentum and kinetic energy are conserved. These collisions are idealized but closely approximated by collisions between hard objects like billiard balls.</p>
+                <p>In elastic collisions, both momentum and <a href="work-energy.html">kinetic energy</a> are conserved. These collisions are idealized but closely approximated by collisions between hard objects like billiard balls.</p>
                 
                 <div class="formula-box">
                     <div class="formula-title">Elastic Collision Conditions</div>
@@ -354,7 +429,7 @@
                 </div>
                 
                 <h3 id="center">Center of Mass</h3>
-                <p>The <strong>center of mass</strong> is the point that represents the average position of all the mass in a system. For a system of particles, the center of mass moves as if all the mass were concentrated at that point and all external forces were applied there.</p>
+                <p>The <strong>center of mass</strong> is the point that represents the average position of all the mass in a system. For a system of particles, the center of mass moves as if all the mass were concentrated at that point and all external forces were applied there. This concept connects to <a href="circular-rotational-motion.html">rotational motion</a>, where the center of mass plays a crucial role in analyzing rotation.</p>
                 
                 <div class="formula-box">
                     <div class="formula-title">Center of Mass Position</div>
@@ -429,6 +504,17 @@
                     </div>
                 </div>
                 
+                <h2>Key Takeaways</h2>
+                <ul>
+                    <li><strong>Momentum formula:</strong> p = mv - a vector quantity with magnitude and direction (same as velocity)</li>
+                    <li><strong>SI unit:</strong> kg·m/s (equivalently N·s) - measures quantity of motion</li>
+                    <li><strong>Conservation of momentum:</strong> Total momentum of an isolated system remains constant in collisions and interactions</li>
+                    <li><strong>Impulse:</strong> J = FΔt = Δp - a force applied over time changes momentum</li>
+                    <li><strong>Elastic collisions:</strong> Both momentum and kinetic energy conserved</li>
+                    <li><strong>Inelastic collisions:</strong> Only momentum conserved; kinetic energy lost to heat, sound, deformation</li>
+                    <li><strong>Perfectly inelastic:</strong> Objects stick together; vf = (m₁v₁ᵢ + m₂v₂ᵢ)/(m₁ + m₂)</li>
+                </ul>
+                
                 <h2>Key Concepts Summary</h2>
                 <ul>
                     <li><strong>Momentum:</strong> \(\vec{p} = m\vec{v}\) - quantity of motion</li>
@@ -438,6 +524,30 @@
                     <li><strong>Inelastic collisions:</strong> Only momentum conserved</li>
                     <li><strong>Center of mass:</strong> Average position of system's mass</li>
                 </ul>
+                
+                <h2>Frequently Asked Questions</h2>
+                <div class="formula-box" style="border-left-color: #28a745;">
+                    <h4>What is the momentum formula?</h4>
+                    <p>The momentum formula is p = mv, where p is momentum (kg·m/s), m is mass (kg), and v is velocity (m/s). Momentum is a vector quantity in the direction of velocity.</p>
+                    
+                    <h4>What is the SI unit of momentum?</h4>
+                    <p>The SI unit of momentum is kg·m/s (kilogram-meter per second), which is equivalent to N·s (newton-second). Both units represent the same physical quantity.</p>
+                    
+                    <h4>What is impulse and how is it related to momentum?</h4>
+                    <p>Impulse is the product of force and time: J = FΔt. It equals the change in momentum: J = Δp = m(v_f - v_i). Impulse measures how much a force changes an object's momentum over time.</p>
+                    
+                    <h4>What is the law of conservation of momentum?</h4>
+                    <p>The law of conservation of momentum states that the total momentum of an isolated system (no external net force) remains constant. In a collision: m₁v₁ᵢ + m₂v₂ᵢ = m₁v₁f + m₂v₂f. This principle applies to all collisions.</p>
+                    
+                    <h4>What is the difference between elastic and inelastic collisions?</h4>
+                    <p>In elastic collisions, both momentum and kinetic energy are conserved. In inelastic collisions, momentum is conserved but kinetic energy is not—some energy converts to heat, sound, or deformation. Both types obey conservation of momentum.</p>
+                    
+                    <h4>What is a perfectly inelastic collision?</h4>
+                    <p>A perfectly inelastic collision occurs when objects stick together after colliding and move with a common final velocity. The formula is m₁v₁ᵢ + m₂v₂ᵢ = (m₁ + m₂)vf, where vf = (m₁v₁ᵢ + m₂v₂ᵢ)/(m₁ + m₂).</p>
+                    
+                    <h4>Is momentum a vector or scalar quantity?</h4>
+                    <p>Momentum is a vector quantity. It has both magnitude (p = mv) and direction (same as the velocity vector). In collisions, you must consider the direction when adding momenta.</p>
+                </div>
                 
                 <div class="text-center mt-5 mb-3">
                     <a href="index.html#physics" class="btn btn-outline-primary btn-lg">Back to Physics Topics</a>
