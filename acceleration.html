@@ -67,6 +67,20 @@
           "@type": "Answer",
           "text": "The unit is m/s² (meters per second squared). It's \"per second squared\" because acceleration measures how velocity (already m/s) changes each second."
         }
+      }, {
+        "@type": "Question",
+        "name": "What is the formula for the magnitude of acceleration?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In one dimension, the magnitude of acceleration is |a| = |Δv|/Δt. In two or three dimensions, |a| = √(a_x² + a_y²) or |a| = √(a_x² + a_y² + a_z²), using the acceleration components along each axis."
+        }
+      }, {
+        "@type": "Question",
+        "name": "Is acceleration a base quantity or a derived quantity?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Acceleration is a derived quantity, not a base quantity. It is built from the SI base quantities length and time, with dimension [L T⁻²] and SI unit meters per second squared (m/s²)."
+        }
       }]
     }
     </script>
@@ -280,6 +294,7 @@
                         <ol>
                             <li><a href="#definition">Definition and Measurement</a></li>
                             <li><a href="#average">Average Acceleration</a></li>
+                            <li><a href="#formulas-magnitude">Acceleration Formulas and Magnitude</a></li>
                             <li><a href="#instantaneous">Instantaneous Acceleration</a></li>
                             <li><a href="#constant">Constant Acceleration</a></li>
                             <li><a href="#gravity">Acceleration Due to Gravity</a></li>
@@ -296,6 +311,7 @@
                     <li><strong>Both speed and direction</strong> simultaneously</li>
                 </ul>
                 <p>The SI unit of acceleration is meters per second squared (m/s²), which can be interpreted as "meters per second, per second" - the change in velocity per unit time.</p>
+                <p>Acceleration is a derived quantity (not a base quantity). The SI base quantities involved are length and time, giving dimension [L T⁻²] and the SI unit m/s².</p>
                 
                 <h3 id="average">Average Acceleration</h3>
                 <p>Average acceleration is calculated by dividing the change in velocity by the time interval over which the change occurs. This gives us the overall rate of change of velocity over a time period.</p>
@@ -322,6 +338,43 @@
                     <p>A car accelerates from 10 m/s to 30 m/s in 5 seconds. Calculate the average acceleration.</p>
                     <p>\[a_{avg} = \frac{30 \text{ m/s} - 10 \text{ m/s}}{5 \text{ s}} = \frac{20 \text{ m/s}}{5 \text{ s}} = 4 \text{ m/s}^2\]</p>
                     <p>The car's velocity increases by 4 m/s every second.</p>
+                </div>
+                
+                <h3 id="formulas-magnitude">Acceleration Formulas and Magnitude</h3>
+                <p>These are the core acceleration formulas used in one-dimensional motion, Newton's second law, and circular motion:</p>
+                
+                <div class="formula-box">
+                    <div class="formula-title">Core Acceleration Formulas</div>
+                    <div class="equation">
+                        \[a = \frac{\Delta v}{\Delta t} = \frac{v_f - v_i}{t}\]
+                        \[v = v_0 + at\]
+                        \[\Delta x = v_0 t + \frac{1}{2}at^2\]
+                        \[v^2 = v_0^2 + 2a\Delta x\]
+                        \[a = \frac{F}{m}\]
+                        \[a_c = \frac{v^2}{r}\]
+                    </div>
+                    <div class="variables">
+                        <strong>Where:</strong>
+                        <ul>
+                            <li>\(a = \Delta v/\Delta t = (v_f - v_i)/t\) — average acceleration from change in velocity over time</li>
+                            <li>\(v = v_0 + at\) — final velocity under constant acceleration</li>
+                            <li>\(\Delta x = v_0 t + \frac{1}{2}at^2\) — displacement under constant acceleration</li>
+                            <li>\(v^2 = v_0^2 + 2a\Delta x\) — velocity–displacement relation (time not needed)</li>
+                            <li>\(a = F/m\) — Newton's second law</li>
+                            <li>\(a_c = v^2/r\) — centripetal acceleration</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <p>The magnitude of acceleration is the size of the acceleration vector. In 2D, \(|a| = \sqrt{a_x^2 + a_y^2}\); in 3D, add \(a_z^2\) under the square root: \(|a| = \sqrt{a_x^2 + a_y^2 + a_z^2}\).</p>
+                
+                <div class="example-box">
+                    <div class="example-title">Example: Magnitude of Acceleration</div>
+                    <p>A car increases its speed from 10 m/s to 30 m/s in 5 s with constant acceleration. What is the magnitude of its acceleration?</p>
+                    <p><strong>Given:</strong> \(v_i = 10\) m/s, \(v_f = 30\) m/s, \(t = 5\) s</p>
+                    <p><strong>Formula:</strong> \(a = \dfrac{v_f - v_i}{t}\)</p>
+                    <p>\[a = \frac{30 \text{ m/s} - 10 \text{ m/s}}{5 \text{ s}} = \frac{20 \text{ m/s}}{5 \text{ s}} = 4 \text{ m/s}^2\]</p>
+                    <p>The magnitude of the car's acceleration is 4 m/s².</p>
                 </div>
                 
                 <h3 id="instantaneous">Instantaneous Acceleration</h3>
@@ -468,6 +521,12 @@
                     
                     <h4>What is the unit of acceleration?</h4>
                     <p>The unit is m/s² (meters per second squared). It's "per second squared" because acceleration measures how velocity (already m/s) changes each second.</p>
+                    
+                    <h4>What is the formula for the magnitude of acceleration?</h4>
+                    <p>In one dimension, the magnitude of acceleration is |a| = |Δv|/Δt. In two or three dimensions, |a| = √(a_x² + a_y²) or |a| = √(a_x² + a_y² + a_z²), using the acceleration components along each axis.</p>
+                    
+                    <h4>Is acceleration a base quantity or a derived quantity?</h4>
+                    <p>Acceleration is a derived quantity, not a base quantity. It is built from the SI base quantities length and time, with dimension [L T⁻²] and SI unit meters per second squared (m/s²).</p>
                 </div>
                 
                 <div class="text-center mt-5 mb-3">
