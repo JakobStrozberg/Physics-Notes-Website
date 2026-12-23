@@ -51,21 +51,35 @@
         "name": "What are the main formulas for motion in 1D?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The main kinematic equations for constant acceleration in one dimension are: (1) v = v₀ + at, (2) x = x₀ + v₀t + ½at², (3) v² = v₀² + 2a(x - x₀), and (4) x - x₀ = ½(v₀ + v)t. These relate position, velocity, acceleration, and time."
+          "text": "For constant acceleration, use these kinematic equations: v = v₀ + at (velocity after time t), x = x₀ + v₀t + ½at² (position after time t), v² = v₀² + 2a(x - x₀) (velocity after displacement), and Δx = ½(v₀ + v)t (displacement from average velocity)."
         }
       }, {
         "@type": "Question",
-        "name": "What is the difference between displacement and distance?",
+        "name": "What's the difference between displacement and distance?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Displacement is the change in position (final position minus initial position) and includes direction, so it can be negative. Distance is the total path length traveled and is always positive. For example, if you walk 5m forward then 3m back, your displacement is 2m but distance traveled is 8m."
+          "text": "Displacement is the straight-line change from start to end position and includes direction (can be negative). Distance is the total path length and is always positive. If you walk 5m forward then 3m back, displacement = 2m, distance = 8m."
         }
       }, {
         "@type": "Question",
         "name": "What is velocity vs speed?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Velocity is the rate of change of displacement with respect to time and includes direction (it's a vector). Speed is the magnitude of velocity and is always positive. Average velocity equals displacement divided by time, while speed is distance divided by time."
+          "text": "Velocity includes direction (vector quantity) and equals displacement/time. Speed is just how fast something moves (scalar) and equals distance/time. A car going 60 km/h north has a speed of 60 km/h and velocity of +60 km/h (if north is positive)."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What is motion in one dimension also known as?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Motion in one dimension is also known as rectilinear motion, linear motion, or straight-line motion. All of these terms describe movement along a single straight line or axis, where position is given by one coordinate."
+        }
+      }, {
+        "@type": "Question",
+        "name": "What are examples of one-dimensional motion?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Everyday examples of one-dimensional motion include a car driving on a straight highway, a ball or apple falling straight down under gravity, a train moving on a straight track, an elevator moving vertically, and a sprinter running on a straight 100 m track. Each is one-dimensional because the object's position can be described with a single coordinate axis."
         }
       }]
     }
@@ -318,14 +332,14 @@
             <div class="topic-content">
                 <div class="formula-box" style="border-left-color: #007bff; background: linear-gradient(135deg, #e3f2fd 0%, #f8f9fa 100%);">
                     <div class="formula-title">Quick Answers</div>
-                    <p><strong>What is motion in one dimension?</strong> Motion along a single straight line or axis, where position is described by one coordinate (x) and direction is given by its sign (+ or −).</p>
+                    <p><strong>What is motion in one dimension?</strong> Motion along a single straight line or axis — also known as <strong>rectilinear motion</strong>, <strong>linear motion</strong>, or <strong>straight-line motion</strong> — where position is described by one coordinate (x) and direction is given by its sign (+ or −).</p>
                     <p><strong>Core quantities:</strong> Displacement Δx = x<sub>f</sub> − x<sub>i</sub>, average velocity v = Δx/Δt, average acceleration a = Δv/Δt.</p>
                     <p><strong>Kinematic equations (constant acceleration):</strong> v = v₀ + at; x = x₀ + v₀t + ½at²; v² = v₀² + 2a(x − x₀); Δx = ½(v₀ + v)t.</p>
                     <p style="margin-bottom: 0;"><strong>Free fall:</strong> One-dimensional motion with acceleration a = −g, where g ≈ 9.8 m/s² (taking upward as positive).</p>
                 </div>
                 
                 <h2>Introduction to Motion in One Dimension</h2>
-                <p>Motion in one dimension, also known as linear motion, describes the movement of objects along a straight line. This is the simplest form of motion and serves as the foundation for understanding more complex movements. We'll explore how to describe position, calculate displacement and velocity, and understand the relationship between these fundamental quantities.</p>
+                <p>Motion in one dimension, also known as <strong>rectilinear motion</strong>, <strong>linear motion</strong>, or <strong>straight-line motion</strong>, describes the movement of objects along a straight line. This is the simplest form of motion and serves as the foundation for understanding more complex movements. We'll explore how to describe position, calculate displacement and velocity, and understand the relationship between these fundamental quantities.</p>
                 
                 <div class="motion-demo">
                     <h4>Motion Visualization</h4>
@@ -350,6 +364,7 @@
                             <li><a href="#acceleration">Acceleration in One Dimension</a></li>
                             <li><a href="#equations">Kinematic Equations</a></li>
                             <li><a href="#free-fall">Free Fall Motion</a></li>
+                            <li><a href="#examples">Examples of One-Dimensional Motion</a></li>
                         </ol>
                     </div>
                 </div>
@@ -448,6 +463,46 @@
                         </ul>
                     </div>
                 </div>
+
+                <p><strong>1D Kinematic Equations at a Glance</strong> — pick the equation that includes the knowns and skips the unknown you do not have:</p>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm">
+                        <thead>
+                            <tr>
+                                <th scope="col">Equation</th>
+                                <th scope="col">Variables Used</th>
+                                <th scope="col">Missing Variable</th>
+                                <th scope="col">Best Used When</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>\(v = v_0 + at\)</td>
+                                <td>\(v\), \(v_0\), \(a\), \(t\)</td>
+                                <td>\(x\) (position)</td>
+                                <td>You need velocity after a given time and do not care about position</td>
+                            </tr>
+                            <tr>
+                                <td>\(x = x_0 + v_0 t + \frac{1}{2}at^2\)</td>
+                                <td>\(x\), \(x_0\), \(v_0\), \(a\), \(t\)</td>
+                                <td>\(v\) (final velocity)</td>
+                                <td>You need position or displacement and final velocity is unknown</td>
+                            </tr>
+                            <tr>
+                                <td>\(v^2 = v_0^2 + 2a(x - x_0)\)</td>
+                                <td>\(v\), \(v_0\), \(a\), \(x\)</td>
+                                <td>\(t\) (time)</td>
+                                <td>Time is unknown and you relate velocity to displacement</td>
+                            </tr>
+                            <tr>
+                                <td>\(\Delta x = \frac{1}{2}(v_0 + v)t\)</td>
+                                <td>\(\Delta x\), \(v_0\), \(v\), \(t\)</td>
+                                <td>\(a\) (acceleration)</td>
+                                <td>Acceleration is unknown and you know both velocities</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
                 
                 <h3 id="free-fall">Free Fall Motion</h3>
                 <p>When an object falls under the influence of gravity alone (ignoring air resistance), it experiences <strong>free fall</strong>. Near the Earth's surface, all objects fall with the same acceleration due to gravity, regardless of their mass. This constant acceleration is a fundamental concept that connects to <a href="forces-newtons-laws.html">Newton's laws and gravitational force</a>.</p>
@@ -475,6 +530,16 @@
                     <p><strong>Step 2:</strong> Find velocity using \(v = v_0 + at\)</p>
                     <p>\[v = 0 + 9.8 \times 2.02 = 19.8 \text{ m/s downward}\]</p>
                 </div>
+
+                <h3 id="examples">Examples of One-Dimensional Motion</h3>
+                <p>These everyday situations are one-dimensional because the object's position is described by a single coordinate axis:</p>
+                <ul>
+                    <li><strong>Car on a straight highway</strong> — position along the road can be tracked with one x-coordinate.</li>
+                    <li><strong>Ball or apple falling straight down</strong> — under gravity, motion is along a vertical line only.</li>
+                    <li><strong>Train on a straight track</strong> — forward or backward travel is still motion on one axis.</li>
+                    <li><strong>Elevator moving vertically</strong> — up and down motion uses a single height (y) coordinate.</li>
+                    <li><strong>Sprinter on a straight 100 m track</strong> — the race distance is measured along one straight line.</li>
+                </ul>
                 
                 <h2>Key Takeaways</h2>
                 <ul>
@@ -485,6 +550,7 @@
                     <li><strong>Kinematic equations</strong> apply only when acceleration is constant</li>
                     <li><strong>Free fall</strong> is motion under gravity alone with \(a = g = 9.8\) m/s²</li>
                 </ul>
+                <p>Once you are comfortable with 1D (rectilinear) motion, continue to <a href="motion-two-dimensions.html">Motion in Two Dimensions</a> for projectile motion and 2D vectors.</p>
                 
                 <h2>Frequently Asked Questions</h2>
                 <div class="formula-box" style="border-left-color: #28a745;">
@@ -499,6 +565,12 @@
                     
                     <h4>What is velocity vs speed?</h4>
                     <p>Velocity includes direction (vector quantity) and equals displacement/time. Speed is just how fast something moves (scalar) and equals distance/time. A car going 60 km/h north has a speed of 60 km/h and velocity of +60 km/h (if north is positive).</p>
+
+                    <h4>What is motion in one dimension also known as?</h4>
+                    <p>Motion in one dimension is also known as <strong>rectilinear motion</strong>, <strong>linear motion</strong>, or <strong>straight-line motion</strong>. All of these terms describe movement along a single straight line or axis, where position is given by one coordinate.</p>
+
+                    <h4>What are examples of one-dimensional motion?</h4>
+                    <p>Everyday examples of one-dimensional motion include a car driving on a straight highway, a ball or apple falling straight down under gravity, a train moving on a straight track, an elevator moving vertically, and a sprinter running on a straight 100 m track. Each is one-dimensional because the object's position can be described with a single coordinate axis.</p>
                 </div>
                 
                 <div class="text-center mt-5 mb-3">
